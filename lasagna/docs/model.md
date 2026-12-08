@@ -1,8 +1,8 @@
-\# Model (2D winding-space → image-space fitting)
+# Model (2D winding-space → image-space fitting)
 
 ## Goal
 
-- Implement the full model in [`model.py`](model.py), including:
+- Implement the full model in [`model.py`](../model.py), including:
 	- parameterization (mesh positions, global transforms)
 	- target creation (cosine signal, optional modulation)
 	- any resampling helpers needed for losses/visualization
@@ -30,7 +30,7 @@ The fitting/optimization code should consume the model as a black box and not re
 ### 2) Image coordinates (data domain)
 
 - The input is an image in 2D pixel space.
-- All `xy` tensors use pixel coordinates (see [`docs/modeling.md`](docs/modeling.md)).
+- All `xy` tensors use pixel coordinates (see [`docs/modeling.md`](modeling.md)).
 
 ## What the model computes
 
@@ -49,7 +49,7 @@ FitResult fields:
 	- `mask_lr`: validity mask for `xy_lr` `(N,1,Hm,Wm)`.
 	- `mask_conn`: validity mask for `xy_conn` `(N,1,Hm,Wm,3)`.
 
-	Direction encoding is documented in [`docs/modeling.md`](docs/modeling.md).
+	Direction encoding is documented in [`docs/modeling.md`](modeling.md).
 
 ## Z (depth) semantics
 
